@@ -362,7 +362,7 @@ const FOODS = [
     phonetic: "CHOH-lay buh-TOO-ray",
     city: "Delhi",
     spice: "Medium-Spicy",
-    img: "https://images.food52.com/kvFaO6LFKQC5liPuylOst8KiVoM=/66dd178d-7bf9-4e12-b48a-63449e3e6f17--2017-0418_how-to-make-an-indian-thali_julia-gartland_451.jpg",
+    img: "https://images.squarespace-cdn.com/content/v1/578753d7d482e9c3a909de40/6ac175fa-114a-4d12-bfe5-646c50e9b646/4832483B-A5AA-43E3-9350-EB38158550A8.jpg",
     desc: "Puffed golden fried bread torn apart and dipped into rich, dark spiced chickpea curry with pickled onions and lime.",
     story: "Delhi's undisputed Sunday morning ritual — best eaten seconds after the bread puffs up like a hot-air balloon."
   },
@@ -371,7 +371,7 @@ const FOODS = [
     phonetic: "pyaaz kuh-CHOR-ee",
     city: "Jaipur",
     spice: "Spicy",
-    img: "https://images.pexels.com/photos/34270741/pexels-photo-34270741/free-photo-of-delicious-indian-street-food-pani-puri.jpeg",
+    img: "https://simplytadka.com/wp-content/uploads/2023/05/pyaaz-kachori-2.jpg",
     desc: "Shatteringly crisp layered pastry packed with caramelized onions, toasted fennel, coriander, and tamarind chutney.",
     story: "Born in Rajasthan's royal kitchens as a travel-friendly snack — Jaipur locals line up early before batches sell out."
   },
@@ -380,7 +380,7 @@ const FOODS = [
     phonetic: "KOOL-hud LUS-see",
     city: "Jaipur",
     spice: "Zero Spice · Sweet",
-    img: "https://images.pexels.com/photos/36662612/pexels-photo-36662612/free-photo-of-traditional-clay-cup-masala-chai-street-vendor.jpeg?auto=compress&w=1260&h=750&dpr=1",
+    img: "https://images.pexels.com/photos/6808666/pexels-photo-6808666.jpeg?auto=compress&w=1260&h=750&dpr=1",
     desc: "Thick, cold hand-churned sweet yogurt crowned with rich cream and served in an unglazed terracotta clay cup.",
     story: "The porous baked clay cools the lassi naturally, adds an earthy aroma, and returns cleanly to soil afterward."
   },
@@ -389,7 +389,7 @@ const FOODS = [
     phonetic: "SOOR-tee oon-DHEE-yoo",
     city: "Gujarat",
     spice: "Mild-Medium",
-    img: "https://images.food52.com/kvFaO6LFKQC5liPuylOst8KiVoM=/66dd178d-7bf9-4e12-b48a-63449e3e6f17--2017-0418_how-to-make-an-indian-thali_julia-gartland_451.jpg",
+    img: "https://images.squarespace-cdn.com/content/v1/578753d7d482e9c3a909de40/1737125413944-IK0ORNB76FWJSUNPXBZ9/Undhiyu%2Bsoam%2B%25281%2529.jpg?format=2500w",
     desc: "South Gujarat's prized winter medley of purple yam, green beans, baby eggplants, and spiced fenugreek dumplings cooked with green garlic.",
     story: "Named after 'undhu' (upside-down) because villagers buried sealed clay pots upside-down under glowing embers. Only made in winter — December is peak season."
   },
@@ -398,7 +398,7 @@ const FOODS = [
     phonetic: "SOOR-tee LOH-choh",
     city: "Gujarat",
     spice: "Mild",
-    img: "https://images.stockcake.com/public/c/1/8/c18614c9-1fcc-41c0-b3c2-084efde7cd75_large/traditional-indian-festival-stockcake.jpg",
+    img: "https://images.squarespace-cdn.com/content/v1/578753d7d482e9c3a909de40/1693287800912-EVL4X186T4G4R590NPME/53908858.jpg?format=1500w",
     desc: "Velvety steamed chickpea-flour snack finished with butter, green chutney, tangy spice dust, and crunchy sev — paired with airy yellow khaman.",
     story: "'Locho' literally means 'mistake' in Gujarati — invented when a Surat cook accidentally over-watered dhokla batter and created a citywide obsession."
   },
@@ -416,7 +416,7 @@ const FOODS = [
     phonetic: "pahv BHAH-jee",
     city: "Mumbai",
     spice: "Medium",
-    img: "https://ministryofcurry.com/wp-content/uploads/2024/06/vada-pav-3.jpg",
+    img: "https://www.ruchikrandhap.com/wp-content/uploads/2018/04/Pav-Bhaji-2-1.jpg",
     desc: "Rich, buttery mashed spiced vegetables seared on a huge flat iron griddle and scooped up with griddled rolls, crisp onion, and lime.",
     story: "Invented in the 1850s as a fast, hot midnight meal for Bombay's cotton-mill workers during the American Civil War cotton boom."
   },
