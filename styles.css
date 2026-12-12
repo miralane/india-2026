@@ -284,8 +284,8 @@ a {
 
 /* 3-up or 4-up crisp square-top editorial cards sharing 1px black borders */
 .place-card {
-  flex: 0 0 236px;
-  width: 236px;
+  flex: 0 0 228px;
+  width: 228px;
   border-right: 1px solid var(--hairline);
   border-bottom: 1px solid var(--hairline);
   background: var(--card-bg);

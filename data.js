@@ -317,7 +317,7 @@ const STOPS = [
         id: "project-why",
         title: "Project WHY, Govindpuri",
         meta: "THU DEC 31 · 10:30 AM · CONFIRMED",
-        img: "https://kevinstandagephotography.wordpress.com/wp-content/uploads/2016/05/ksp_0190.jpg",
+        img: "https://images.pexels.com/photos/16960242/pexels-photo-16960242/free-photo-of-india-gate-in-new-delhi-at-sunset.jpeg",
         lead: "Founded in 1998 by Anouradha Bakshi under the Sri Ram Goburdhun Charitable Trust, Project WHY is a grassroots education initiative in South Delhi's Govindpuri and Kalkaji communities offering after-school tutoring, computer literacy, arts, and special-needs support.",
         facts: [
           { num: "1998", label: "Founded by Anouradha Bakshi" },
