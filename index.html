@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>India — Dec 19 to Jan 1</title>
+  <meta name="description" content="An interactive editorial field guide to Aidan and Mira's December 2026–January 2027 journey across Delhi, Jaipur, Gunasvel, Surat, and Mumbai." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23F8F7F4' stroke='%231A1A1A' stroke-width='4'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='34' fill='%231A1A1A'%3EI%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-frame">
+    <!-- TOP BAR -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <a href="#places" class="brand-mark" id="brand-home" aria-label="India Trip Home">
+          <!-- Minimalist woodcut elephant silhouette -->
+          <svg width="32" height="26" viewBox="0 0 48 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M9 17C9 10.5 14.5 6 22 6C27.5 6 31.5 8.2 33.8 11.2C35.2 9.4 37.4 8.5 39.2 9.3C41.4 10.3 41.8 13.5 40 16.4C41.5 17.5 43.2 18.2 44.8 17.2C45.6 16.7 46.5 17.5 46 18.7C45.1 21 42.3 22.8 39.3 21.8C38.4 21.5 37.6 21 37 20.4V31.5C37 32.3 36.3 33 35.5 33H32.2C31.4 33 30.8 32.3 30.8 31.5V25.5H20.5V31.5C20.5 32.3 19.9 33 19.1 33H15.8C15 33 14.4 32.3 14.4 31.5V23.8C11.4 22.8 9 20.4 9 17ZM14.5 11.5C11.2 12.2 10.5 15.8 12.8 17.8C15.2 19.8 19 18 19.2 14.6C19.4 12.1 17 11 14.5 11.5ZM7.5 17.2C5.2 17.8 4.2 19.9 4.7 22.3C4.9 23.1 6.1 22.9 6 22C5.8 20.5 6.4 19.3 7.8 18.8C8.4 18.5 8.1 17 7.5 17.2Z" fill="#1A1A1A"/>
+            <circle cx="34.5" cy="14" r="1.2" fill="#F8F7F4"/>
+          </svg>
+        </a>
+
+        <nav class="main-nav" aria-label="Primary navigation">
+          <button class="nav-link active" data-view="places" type="button">Places</button>
+          <button class="nav-link" data-view="route" type="button">Route</button>
+          <button class="nav-link" data-view="food" type="button">Food</button>
+          <button class="nav-link" data-view="notes" type="button">Field Notes</button>
+        </nav>
+      </div>
+
+      <div class="topbar-right">
+        <span class="meta-label">Aidan &amp; Mira</span>
+        <span class="divider" aria-hidden="true">|</span>
+        <span class="meta-label" id="ist-clock" title="Current time in India (IST, UTC+5:30)">IST --:--</span>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="content-wrap">
+      <!-- VIEW 1: PLACES (DEFAULT GALLERY STRIPS) -->
+      <section class="view-section active" id="view-places" aria-label="Places along the itinerary">
+        <div class="editorial-intro">
+          <h1>Welcome to<br />India, <em>Aidan</em>.</h1>
+          <p class="intro-copy">
+            December 19 to January 1 — four cities, one village, and a <em>very</em> fast train. Select any frame below to explore the architecture, history, and surprising details behind each stop.
+          </p>
+          <div class="intro-meta-strip">
+            <span>SEA &rarr; AMS &rarr; DEL &rarr; JAI &rarr; STV / GUNASVEL &rarr; BOM &rarr; DEL</span>
+            <span class="dot">&middot;</span>
+            <span id="countdown-text">7 DAYS UNTIL DEPARTURE</span>
+          </div>
+        </div>
+
+        <div id="places-rows"></div>
+
+        <!-- Bottom subtle action bar (inspired by SKIP / DONE footer) -->
+        <div class="bottom-bar">
+          <button class="text-action" data-jump-view="route" type="button">View Route Map</button>
+          <button class="text-action underlined" id="btn-copy-shortlist-footer" type="button">Copy Mumbai Shortlist</button>
+        </div>
+      </section>
+
+      <!-- VIEW 2: ROUTE MAP & SCHEDULE LEDGER -->
+      <section class="view-section" id="view-route" aria-label="Route map and itinerary ledger">
+        <div class="editorial-intro">
+          <h1>The <em>Five-Leg</em><br />Loop.</h1>
+          <p class="intro-copy">
+            Roughly 2,360 kilometers inside India: three domestic flights, one semi-high-speed rail sprint down the Gujarat coast, and a <em>13.5-hour</em> jump ahead of Seattle.
+          </p>
+        </div>
+
+        <div class="route-grid">
+          <div class="route-map-box">
+            <div class="box-header">
+              <span class="micro-label">WEST &amp; NORTH INDIA · DEC 21 – JAN 1</span>
+              <button class="text-action underlined" id="btn-animate-route" type="button">Trace Route</button>
+            </div>
+            <div class="svg-canvas">
+              <svg viewBox="0 0 600 520" role="img" aria-label="Minimalist route map of India showing Delhi, Jaipur, Gunasvel/Surat, and Mumbai">
+                <!-- Subtle map graticule ticks -->
+                <line x1="0" y1="138" x2="600" y2="138" stroke="#E5E2DA" stroke-width="0.75" />
+                <line x1="0" y1="316" x2="600" y2="316" stroke="#E5E2DA" stroke-width="0.75" />
+                <line x1="200" y1="0" x2="200" y2="520" stroke="#E5E2DA" stroke-width="0.75" />
+                <line x1="286" y1="0" x2="286" y2="520" stroke="#E5E2DA" stroke-width="0.75" />
+
+                <!-- India landmass -->
+                <path
+                  d="M 248 26 L 284 22 L 315 48 L 322 76 L 348 108 L 378 130 L 428 148 L 474 146 L 516 128 L 552 138 L 564 162 L 538 192 L 510 198 L 496 226 L 465 212 L 434 226 L 418 258 L 392 292 L 352 336 L 328 386 L 308 446 L 286 488 L 266 494 L 250 456 L 234 402 L 214 348 L 204 304 L 194 278 L 172 288 L 146 276 L 136 250 L 160 232 L 130 218 L 146 196 L 182 184 L 188 158 L 214 128 L 228 96 L 234 54 Z"
+                  fill="#FFFFFF"
+                  stroke="#1A1A1A"
+                  stroke-width="1.2"
+                />
+
+                <text x="64" y="400" fill="#8C8980" font-family="Inter, sans-serif" font-size="9" letter-spacing="2.2">ARABIAN SEA</text>
+                <text x="412" y="425" fill="#8C8980" font-family="Inter, sans-serif" font-size="9" letter-spacing="2.2">BAY OF BENGAL</text>
+
+                <!-- Flight paths (dashed) & Train path (solid bold) -->
+                <path id="mpath-1" d="M 286 138 Q 262 152 255 178" fill="none" stroke="#1A1A1A" stroke-width="1.5" stroke-dasharray="4 4" />
+                <path id="mpath-2" d="M 255 178 Q 214 214 202 268" fill="none" stroke="#1A1A1A" stroke-width="1.5" stroke-dasharray="4 4" />
+                <path id="mpath-3" d="M 202 268 Q 194 292 200 316" fill="none" stroke="#B83B28" stroke-width="2.6" />
+                <path id="mpath-4" d="M 200 316 Q 285 256 286 138" fill="none" stroke="#1A1A1A" stroke-width="1.5" stroke-dasharray="4 4" />
+
+                <!-- Moving dot -->
+                <circle id="map-traveler" cx="286" cy="138" r="6" fill="#B83B28" stroke="#FFFFFF" stroke-width="2" style="opacity:0;" />
+
+                <!-- Stop pins -->
+                <g class="map-node active" data-stop="delhi-1" tabindex="0" role="button" aria-label="New Delhi">
+                  <circle cx="286" cy="138" r="5.5" fill="#1A1A1A" stroke="#FFFFFF" stroke-width="1.5" />
+                  <text x="299" y="135" fill="#1A1A1A" font-family="Newsreader, serif" font-size="14" font-weight="500">New Delhi</text>
+                  <text x="299" y="147" fill="#6B6860" font-family="Inter, sans-serif" font-size="8.5" letter-spacing="1">DEC 21–22 &amp; DEC 30–JAN 1</text>
+                </g>
+
+                <g class="map-node" data-stop="jaipur" tabindex="0" role="button" aria-label="Jaipur">
+                  <circle cx="255" cy="178" r="5.5" fill="#1A1A1A" stroke="#FFFFFF" stroke-width="1.5" />
+                  <text x="268" y="177" fill="#1A1A1A" font-family="Newsreader, serif" font-size="14" font-weight="500">Jaipur</text>
+                  <text x="268" y="189" fill="#6B6860" font-family="Inter, sans-serif" font-size="8.5" letter-spacing="1">DEC 22–24 · PINK CITY</text>
+                </g>
+
+                <g class="map-node" data-stop="gunasvel" tabindex="0" role="button" aria-label="Gunasvel and Surat">
+                  <circle cx="202" cy="268" r="5.5" fill="#B83B28" stroke="#FFFFFF" stroke-width="1.5" />
+                  <text x="188" y="264" text-anchor="end" fill="#1A1A1A" font-family="Newsreader, serif" font-size="14" font-weight="500">Gunasvel &amp; Surat</text>
+                  <text x="188" y="276" text-anchor="end" fill="#6B6860" font-family="Inter, sans-serif" font-size="8.5" letter-spacing="1">DEC 24–26 · CHRISTMAS</text>
+                </g>
+
+                <g class="map-node" data-stop="mumbai" tabindex="0" role="button" aria-label="Mumbai">
+                  <circle cx="200" cy="316" r="6" fill="#1A1A1A" stroke="#FFFFFF" stroke-width="1.5" />
+                  <text x="186" y="314" text-anchor="end" fill="#1A1A1A" font-family="Newsreader, serif" font-size="14" font-weight="500">Mumbai</text>
+                  <text x="186" y="326" text-anchor="end" fill="#6B6860" font-family="Inter, sans-serif" font-size="8.5" letter-spacing="1">DEC 26–30 · 4 NIGHTS</text>
+                </g>
+              </svg>
+            </div>
+            <div class="map-caption-bar">
+              <span>--- DOMESTIC FLIGHT</span>
+              <span style="color:#B83B28;">&mdash;&mdash; VANDE BHARAT EXPRESS (263 KM)</span>
+            </div>
+          </div>
+
+          <!-- Hairline Schedule Ledger -->
+          <div class="ledger-box" id="route-ledger"></div>
+        </div>
+      </section>
+
+      <!-- VIEW 3: REGIONAL FOOD & STORIES -->
+      <section class="view-section" id="view-food" aria-label="Regional food guide">
+        <div class="editorial-intro">
+          <h1>What to <em>Eat</em><br />Along the Way.</h1>
+          <p class="intro-copy">
+            Indian cuisine changes completely every few hundred kilometers — from Rajasthani onion pastries to <em>winter-only</em> Gujarati clay-pot feasts and Mumbai's 20-rupee street burger.
+          </p>
+          <div class="inline-filters" id="food-filters">
+            <button class="filter-link active" data-city="all" type="button">All Regions</button>
+            <button class="filter-link" data-city="Delhi" type="button">Delhi</button>
+            <button class="filter-link" data-city="Jaipur" type="button">Jaipur</button>
+            <button class="filter-link" data-city="Gujarat" type="button">Gujarat &amp; Surat</button>
+            <button class="filter-link" data-city="Mumbai" type="button">Mumbai</button>
+          </div>
+        </div>
+
+        <div class="food-gallery" id="food-gallery"></div>
+      </section>
+
+      <!-- VIEW 4: FIELD NOTES (CONVERTER, PHRASES, WEATHER) -->
+      <section class="view-section" id="view-notes" aria-label="Practical field notes">
+        <div class="editorial-intro">
+          <h1>Practical<br /><em>Field Notes</em>.</h1>
+          <p class="intro-copy">
+            Quick references for street prices, saying hello in Hindi and Gujarati, and packing for a <em>35-degree swing</em> between northern winter mornings and the Arabian Sea.
+          </p>
+        </div>
+
+        <div class="notes-grid">
+          <!-- Currency Converter -->
+          <div class="note-col">
+            <div class="note-col-head">
+              <h2>Rupee &harr; Dollar</h2>
+              <span class="micro-label">DEC 2026 · ~₹92.3 / $1 USD</span>
+            </div>
+            <div class="converter-inputs">
+              <label class="field-box">
+                <span class="micro-label">INR (₹)</span>
+                <input id="input-inr" type="number" min="0" step="10" value="450" />
+              </label>
+              <label class="field-box">
+                <span class="micro-label">USD ($)</span>
+                <input id="input-usd" type="number" min="0" step="0.5" value="4.88" />
+              </label>
+            </div>
+            <div class="ledger-list">
+              <button class="ledger-row" data-inr="20" type="button">
+                <span>Mumbai street Vada Pav or Cutting Chai</span>
+                <span class="mono-val">₹20</span>
+              </button>
+              <button class="ledger-row" data-inr="80" type="button">
+                <span>Clay-cup Kulhad Lassi in Jaipur</span>
+                <span class="mono-val">₹80</span>
+              </button>
+              <button class="ledger-row" data-inr="250" type="button">
+                <span>Short auto-rickshaw hop</span>
+                <span class="mono-val">₹250</span>
+              </button>
+              <button class="ledger-row" data-inr="450" type="button">
+                <span>NMACC Second Nature + Kusama combo</span>
+                <span class="mono-val">₹450</span>
+              </button>
+              <button class="ledger-row" data-inr="1500" type="button">
+                <span>Bapu Bazaar textile / souvenir budget</span>
+                <span class="mono-val">₹1,500</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Phrasebook -->
+          <div class="note-col">
+            <div class="note-col-head">
+              <h2>Phrases to Know</h2>
+              <div class="mini-tabs">
+                <button class="filter-link active" data-lang="hindi" type="button">Hindi</button>
+                <button class="filter-link" data-lang="gujarati" type="button">Gujarati</button>
+              </div>
+            </div>
+            <div class="ledger-list" id="phrase-list"></div>
+          </div>
+
+          <!-- Weather & Essentials -->
+          <div class="note-col">
+            <div class="note-col-head">
+              <h2>Late-Dec Essentials</h2>
+              <span class="micro-label">48°F NORTH &rarr; 88°F COAST</span>
+            </div>
+            <ul class="editorial-list">
+              <li>
+                <strong>Two Climates in One Bag</strong>
+                <span>Delhi and Jaipur dip into the upper 40s°F at sunrise (bring a hoodie or light jacket), while Gujarat and Mumbai hit the 80s°F by midday.</span>
+              </li>
+              <li>
+                <strong>Real Walking Shoes</strong>
+                <span>Amber Fort's stone ramps, Humayun's Tomb gardens, and the 120 stepped stairs up to Elephanta Caves reward comfortable sneakers.</span>
+              </li>
+              <li>
+                <strong>Power &amp; Transit</strong>
+                <span>India uses Type D / M rounded-prong outlets (230V). Keep a charged power bank handy for the 15-hour flights and the 3.5-hour Vande Bharat Express.</span>
+              </li>
+              <li>
+                <strong>Water &amp; Street Food Rule</strong>
+                <span>Stick strictly to sealed bottled or hotel-filtered water. For street snacks like Pani Puri, choose clean sit-down cafes that use filtered water.</span>
+              </li>
+              <li>
+                <strong>Monday Closures in Mumbai</strong>
+                <span>Both Elephanta Caves and NMACC Art House are closed Mondays (Dec 28) — Tuesday Dec 29 is the open window for both.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span class="micro-label">INDIA · DEC 19, 2026 – JAN 1, 2027</span>
+      <span class="micro-label">DELHI · JAIPUR · GUNASVEL · MUMBAI</span>
+    </footer>
+  </div>
+
+  <!-- EDITORIAL FACT DOSSIER MODAL -->
+  <div class="modal-backdrop" id="dossier-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="dossier-title">
+    <div class="dossier-sheet">
+      <div class="dossier-topbar">
+        <span class="micro-label" id="dossier-kicker">STOP · DATE</span>
+        <button class="text-action" id="dossier-close" type="button">Close &times;</button>
+      </div>
+      <div class="dossier-body">
+        <div class="dossier-photo">
+          <img id="dossier-img" src="" alt="" />
+        </div>
+        <div class="dossier-copy">
+          <h2 id="dossier-title">Title</h2>
+          <p class="dossier-lead" id="dossier-lead"></p>
+
+          <!-- Compelling Key Facts Grid -->
+          <div class="dossier-facts" id="dossier-facts"></div>
+
+          <div class="dossier-detail">
+            <span class="micro-label">LOOK CLOSELY FOR</span>
+            <p id="dossier-notice"></p>
+          </div>
+        </div>
+      </div>
+      <div class="dossier-footer">
+        <div class="dossier-nav-group">
+          <button class="text-action" id="dossier-prev" type="button">&larr; Previous</button>
+          <button class="text-action" id="dossier-next" type="button">Next &rarr;</button>
+        </div>
+        <div id="dossier-extra-action"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
