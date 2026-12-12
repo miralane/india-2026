@@ -14,6 +14,20 @@ const STOPS = [
     summary: "Arrive 1:10 AM IST after crossing 13.5 time zones. Settle into leafy Chanakyapuri and start with Delhi's grandest Mughal garden-tomb.",
     cards: [
       {
+        id: "taj-palace-delhi",
+        title: "Taj Palace, New Delhi",
+        meta: "DEC 20 – 22 · CHANAKYAPURI · OUR STAY",
+        isHotel: true,
+        img: "https://media.privateupgrades.com/_data/default-hotel_image/19/96064/taj-palace-new-delhi-12_1400x1400_auto.jpg",
+        lead: "Our first home base in India sits inside six acres of lush gardens right in Chanakyapuri, New Delhi's leafy diplomatic enclave — a calm landing pad after our overnight flights from Seattle via Amsterdam.",
+        facts: [
+          { num: "6 Acres", label: "Gardens in diplomatic Chanakyapuri" },
+          { num: "1983", label: "Iconic Delhi landmark opened" },
+          { num: "2 Nights", label: "Dec 20 – 22 before flying to Jaipur" }
+        ],
+        notice: "Look out over the ridge forest behind the pool — Chanakyapuri is one of the greenest, quietest pockets in all of New Delhi."
+      },
+      {
         id: "humayun-tomb",
         title: "Humayun's Tomb",
         meta: "DEC 21 · 1570 MUGHAL PROTOTYPE",
@@ -41,10 +55,10 @@ const STOPS = [
       },
       {
         id: "delhi-winter",
-        title: "Chanakyapuri & Winter Chai",
+        title: "Winter Chai & Arrival",
         meta: "DEC 21 · +13.5 HRS AHEAD OF SEATTLE",
         img: "https://images.pexels.com/photos/36662612/pexels-photo-36662612/free-photo-of-traditional-clay-cup-masala-chai-street-vendor.jpeg?auto=compress&w=1260&h=750&dpr=1",
-        lead: "Late December in Delhi has cool misty mornings, low golden sun, and steaming terracotta cups of ginger-cardamom chai. Our hotel sits in six acres of gardens in New Delhi's quiet diplomatic enclave.",
+        lead: "Late December in Delhi has cool misty mornings, low golden sun, and steaming terracotta cups of ginger-cardamom chai to shake off the jet lag before catching our morning hop to Jaipur.",
         facts: [
           { num: "+13.5h", label: "Half-hour offset (UTC+5:30)" },
           { num: "48°F", label: "Typical crisp December sunrise" },
@@ -63,6 +77,20 @@ const STOPS = [
     weather: "50–75°F · Clear desert winter",
     summary: "Meet Ami in Rajasthan's terracotta capital: hilltop Rajput citadels, wind-cooled palaces, painted bazaar gates, and a tuk-tuk street-food crawl.",
     cards: [
+      {
+        id: "jai-mahal",
+        title: "Jai Mahal Palace",
+        meta: "DEC 22 – 24 · 1745 PALACE · OUR STAY",
+        isHotel: true,
+        img: "https://imgstaticcontent.lbb.in/lbbnew/wp-content/uploads/sites/1/2018/01/03124159/020118_jaimahaljaipur.jpg",
+        lead: "Our home base in Jaipur is a real 280-year-old Indo-Saracenic palace that served as the residence of three Prime Ministers of the princely state of Jaipur.",
+        facts: [
+          { num: "1745", label: "Original palace construction date" },
+          { num: "18", label: "Acres of restored Mughal gardens" },
+          { num: "Peacocks", label: "Roaming freely on the lawns at dusk" }
+        ],
+        notice: "Walk out into the terraced garden at sunset — the stepped pools and sandstone pavilions light up with warm lanterns across the lawn."
+      },
       {
         id: "amber-fort",
         title: "Amber Fort & Mirror Hall",
@@ -114,19 +142,6 @@ const STOPS = [
           { num: "₹80", label: "Typical clay-cup Kulhad Lassi (~$0.85)" }
         ],
         notice: "Watch the shopfronts along Johari and Bapu Bazaar — every single building obeys Jaipur's uniform pink paint palette and white geometric borders."
-      },
-      {
-        id: "jai-mahal",
-        title: "Jai Mahal Palace",
-        meta: "1745 · 18 ACRES OF GARDENS",
-        img: "https://imgstaticcontent.lbb.in/lbbnew/wp-content/uploads/sites/1/2018/01/03124159/020118_jaimahaljaipur.jpg",
-        lead: "Our home base in Jaipur is a real 280-year-old Indo-Saracenic palace that served as the residence of three Prime Ministers of the princely state of Jaipur.",
-        facts: [
-          { num: "1745", label: "Original palace construction date" },
-          { num: "18", label: "Acres of restored Mughal gardens" },
-          { num: "Peacocks", label: "Roaming freely on the lawns at dusk" }
-        ],
-        notice: "Walk out into the terraced garden at sunset — the stepped pools and sandstone pavilions light up with warm lanterns across the lawn."
       }
     ]
   },
@@ -191,6 +206,21 @@ const STOPS = [
     isShortlistable: true,
     cards: [
       {
+        id: "taj-harbour",
+        title: "The Taj Mahal Tower, Mumbai",
+        meta: "DEC 26 – 30 · COLABA · OUR STAY",
+        vibe: "History",
+        isHotel: true,
+        img: "https://cdn.audleytravel.com/1050/749/79/16026422-the-taj-mahal-palace--tower.webp",
+        lead: "Our Colaba home base looks straight across Apollo Bunder to the 1924 Gateway of India and the wooden ferries bobbing across Mumbai Harbour — with Marine Drive's coastal seawall minutes away.",
+        facts: [
+          { num: "1903", label: "Taj Palace opened (first w/ electricity)" },
+          { num: "1924", label: "Gateway of India arch completed" },
+          { num: "4 Nights", label: "Confirmed stay · Dec 26–30" }
+        ],
+        notice: "Look at the Sea Lounge inside the heritage wing — it's an iconic harbour-view perch for afternoon tea and elevated Mumbai street snacks."
+      },
+      {
         id: "kusama",
         title: "Second Nature + Kusama Room",
         meta: "TUE DEC 29 · 3:30 PM · NMACC",
@@ -231,20 +261,6 @@ const STOPS = [
           { num: "Closed Mon", label: "120 stone stairs to the main hall" }
         ],
         notice: "Stand squarely in front of the 20-foot Trimurti sculpture — the three faces of Shiva shift in mood from fierce (left) to meditative (center) to serene (right)."
-      },
-      {
-        id: "taj-harbour",
-        title: "Taj Mahal Tower & Gateway",
-        meta: "COLABA · RIGHT OUTSIDE OUR DOOR",
-        vibe: "History",
-        img: "https://cdn.audleytravel.com/1050/749/79/16026422-the-taj-mahal-palace--tower.webp",
-        lead: "Our Colaba home base looks straight across Apollo Bunder to the 1924 Gateway of India and the wooden ferries bobbing across Mumbai Harbour — with Marine Drive's coastal seawall minutes away.",
-        facts: [
-          { num: "1903", label: "Taj Palace opened (first w/ electricity)" },
-          { num: "1924", label: "Gateway of India arch completed" },
-          { num: "4 Nights", label: "Confirmed stay · Dec 26–30" }
-        ],
-        notice: "Look at the Sea Lounge inside the heritage wing — it's an iconic harbour-view perch for afternoon tea and elevated Mumbai street snacks."
       },
       {
         id: "dharavi-dhobi",
@@ -314,6 +330,20 @@ const STOPS = [
     summary: "Close out 2026 with a confirmed New Year's Eve morning visit to Project WHY in Govindpuri, then launch westward into 2027 via Paris back to Seattle.",
     cards: [
       {
+        id: "andaz-delhi",
+        title: "Andaz Delhi, Aerocity",
+        meta: "DEC 30 – JAN 1 · AEROCITY · OUR STAY",
+        isHotel: true,
+        img: "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1093527.jpg",
+        lead: "Our final two nights are right next to Delhi Airport in Aerocity — a modern design hotel curated around 401 original artworks inspired by Delhi's history, craft, and street life.",
+        facts: [
+          { num: "401", label: "Unique Delhi-inspired artworks on site" },
+          { num: "10 min", label: "Easy 2 AM transfer to Terminal 3" },
+          { num: "Dec 30", label: "Afternoon arrival from Mumbai" }
+        ],
+        notice: "Each guest room features one of 401 distinct stories about Delhi — from traditional kite-flying in Old Delhi to modern architecture."
+      },
+      {
         id: "project-why",
         title: "Project WHY, Govindpuri",
         meta: "THU DEC 31 · 10:30 AM · CONFIRMED",
@@ -325,19 +355,6 @@ const STOPS = [
           { num: "Local-led", label: "Former students return as teachers" }
         ],
         notice: "Inspired by her father's parting words — 'Don't lose faith in India' — Project WHY grew from a single small room into multiple neighborhood centers powered by community educators."
-      },
-      {
-        id: "andaz-delhi",
-        title: "Andaz Delhi, Aerocity",
-        meta: "DEC 30 – JAN 1 · 401 DELHI STORIES",
-        img: "https://www.outthere.travel/wp-content/uploads/2020/12/Taj-Mahal-Palace-1.jpg",
-        lead: "Our final two nights are right next to Delhi Airport in Aerocity — a modern design hotel curated around 401 original artworks inspired by Delhi's history, craft, and street life.",
-        facts: [
-          { num: "401", label: "Unique Delhi-inspired artworks on site" },
-          { num: "10 min", label: "Easy 2 AM transfer to Terminal 3" },
-          { num: "Dec 30", label: "Afternoon arrival from Mumbai" }
-        ],
-        notice: "Each guest room features one of 401 distinct stories about Delhi — from traditional kite-flying in Old Delhi to modern architecture."
       },
       {
         id: "time-machine-flight",

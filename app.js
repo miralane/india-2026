@@ -20,7 +20,7 @@ STOPS.forEach(stop => {
       stopId: stop.id,
       stopTitle: stop.title,
       stopSubtitle: stop.subtitle,
-      isShortlistable: Boolean(stop.isShortlistable)
+      isShortlistable: Boolean(stop.isShortlistable) && !card.isHotel
     });
   });
 });
@@ -180,7 +180,7 @@ function renderPlacesRows() {
               const saved = shortlist.includes(card.id);
               return `
                 <div class="place-card" role="button" tabindex="0" data-card-id="${card.id}" aria-label="Read facts about ${card.title}">
-                  ${stop.isShortlistable ? `
+                  ${stop.isShortlistable && !card.isHotel ? `
                     <button
                       class="shortlist-btn ${saved ? "saved" : ""}"
                       data-shortlist="${card.id}"
